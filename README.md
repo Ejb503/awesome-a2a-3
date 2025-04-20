@@ -11,7 +11,8 @@
 * [Server Implementations](#server-implementations)
 * [Frameworks & Libraries](#frameworks--libraries)
 * [Tools & Utilities](#tools--utilities)
-* [Tutorials & Articles](#tutorials--articles)
+* [Articles](#articles)
+* [Tutorials](#-tutorials)
 * [Demos & Examples](#demos--examples)
 * [Related Protocols & Concepts](#related-protocols--concepts)
 * [Community](#community)
@@ -91,11 +92,15 @@ New to A2A? Here's a suggested path:
 * [Aira](https://github.com/IhateCreatingUserNames2/Aira) - An A2A network implementation for hosting, registering, discovering, and interacting with agents
 * [Cognisphere](https://github.com/IhateCreatingUserNames2/Cognisphere) - An AI agent development framework built on Google's ADK, facilitating agent creation for A2A networks
 
-## Tutorials & Articles
+## Articles
 
 * 📄 [Official A2A Conceptual Overview (README)](https://github.com/google/A2A#conceptual-overview) - High-level explanation in the official repo's README
 * 🚀 [Getting Started Guide (Official README)](https://github.com/google/A2A#getting-started) - Links to docs, spec, samples in the official repo's README
 * 🌐 [Agent2Agent Protocol Documentation Site](https://agent2agent.ren) - Community-driven, open-source documentation site for the A2A protocol, built with React/TypeScript, supporting English, Chinese, and Japanese
+
+## 📚 Tutorials
+
+* 🔰 [A2A Tutorial (1): Building Google A2A Demo](https://a2a.ac/posts/a2a-tutorial-build-demo) - Complete walkthrough for setting up an A2A development environment, configuring remote and host agents, and experiencing the end-to-end A2A workflow with a practical bubble sort example
 
 ## Demos & Examples
 
