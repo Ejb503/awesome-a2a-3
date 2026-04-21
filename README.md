@@ -84,6 +84,7 @@ New to A2A? Here's a suggested path:
 * [a2adotnet](https://github.com/azixaka/a2adotnet) #️⃣ - A C#/.NET implementation of the A2A protocol
 * [nestjs-a2a](https://github.com/thestupd/nestjs-a2a) 📇 - A module for integrating the A2A protocol into NestJS applications
 * [python-a2a](https://github.com/themanojdesai/python-a2a) 🐍 - An easy-to-use Python library for implementing the A2A protocol
+* [systemprompt-template](https://github.com/systempromptio/systemprompt-template) 🦀 🏠 - Rust runtime for hosting and governing MCP servers with A2A orchestration. RBAC, secret detection, rate limiting, audit logging, OAuth 2.0. Single ~50MB binary. [BSL-1.1]
 
 ## Tools & Utilities
 
